@@ -1,0 +1,20 @@
+LA CAÑADA HISTÓRICA — PAQUETE PARA COMPILAR APK DESDE EL TELÉFONO
+
+Este ZIP ya incluye el proyecto Android y un flujo de GitHub Actions para compilar el APK en la nube. No necesitas instalar Android Studio en tu teléfono.
+
+PASOS DESDE ANDROID
+1. Descarga y extrae este ZIP con "Mis archivos" > Descargas > toca el ZIP > Extraer.
+2. En Chrome abre https://github.com/ y crea una cuenta o inicia sesión.
+3. Crea un repositorio nuevo llamado la-canada-historica. Para facilitar el proceso, elige Public (o Private si sabes administrar Actions en repositorios privados) y marca Add a README no es necesario.
+4. Dentro del repositorio, toca Add file > Upload files.
+5. En el selector de archivos, entra a la carpeta extraída LaCanadaHistoricaAndroid y selecciona TODO su contenido, incluida la carpeta oculta .github. Si el selector no muestra .github, usa la opción "Mostrar archivos ocultos" en el gestor de archivos o crea el workflow manualmente según el paso 6.
+6. Si no pudiste subir .github, crea el archivo desde GitHub: Add file > Create new file. Como nombre escribe .github/workflows/build-apk.yml. Pega el contenido del archivo build-apk.yml incluido en el ZIP y confirma el commit.
+7. Espera a que termine la ejecución en la pestaña Actions. Abre el trabajo más reciente "Build APK - La Canada Historica".
+8. Al final, en Artifacts, toca "La-Canada-Historica-APK" para descargar un ZIP que contiene app-debug.apk.
+9. Extrae ese ZIP, toca app-debug.apk e instala. Android puede pedir permiso para instalar apps desde Chrome o Archivos; habilítalo solo para esta instalación.
+
+IMPORTANTE
+- El APK de prueba es un APK debug. No es una versión firmada para Play Store.
+- No publiques información privada en aportes; esta versión guarda aportes solo en el propio dispositivo.
+- El repositorio público hace visible el código fuente. No contiene contraseñas ni claves privadas.
+- Si Actions falla, abre el registro del trabajo y comparte una captura del error para corregirlo.
